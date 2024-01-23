@@ -1,4 +1,4 @@
-Manager your Issues:
+The Issue Manager will:
 - Automatically create issues from tasklist.
 - Update issues when checked/unchecked, opening or closing the related issue.
 - Close the issue with the tasklist when all the issues in the tasklist are closed.
