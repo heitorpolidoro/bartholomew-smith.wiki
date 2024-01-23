@@ -15,7 +15,7 @@ pull_request_manager: false
 Other configurations
 ```yaml
 pull_request_manager:
-	merge_method: SQUASH
+  merge_method: SQUASH
 ```
 | Configuration | values                                |
 |---------------|---------------------------------------|
