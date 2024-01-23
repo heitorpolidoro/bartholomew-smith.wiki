@@ -14,7 +14,7 @@ release_manager: false
 ```
 ## Next features
 - Autorelease
-  - [release:dont/no] to don't release automatically release
+  - `[release:dont/no]` to don't release automatically release
   - configuration for:
     - relative version to automatically release
 - Get latest release from file and update it
