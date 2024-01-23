@@ -1,0 +1,20 @@
+Create releases using commands in commits message. The commands are:
+- `[release:1.2.3]`: Will create a release `1.2.3`
+- `[release:major]`: Will create a release based on the latest increasing the _major_ value. 
+If the latest release are `1.2.3` will create the release `2.0.0`
+- `[release:minor]`: Will create a release based on the latest increasing the _minor_ value.
+If the latest release are `1.2.3` will create the release `1.3.0`
+- `[release:bugfix]` or `[release:patch]`: Will create a release based on the latest increasing the _bugfix_ or _path_ value. 
+If the latest release are `1.2.3` will create the release `1.2.4`
+
+## Configuration file
+In the `.bartholomew.yaml` configuration file you can disable the Release Manager
+```yaml
+release_manager: false
+```
+## Next features
+- Autorelease
+  - [release:dont/no] to don't release automatically release
+  - configuration for:
+    - relative version to automatically release
+- Get latest release from file and update it

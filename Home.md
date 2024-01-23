@@ -7,20 +7,22 @@
 Bartholomew "The Butler" Smith is your personal assistant for managing your GitHub repositories.
 This app automates repetitive tasks, helping you save time and focus on what’s important.
 Here’s what GitHub Butler can do for you:
-- **[Pull Request Manager](Pull-Request-Manager.md)**: Automatically creates a pull request with the repository's default branch as base
+- **[Pull Request Manager](Pull-Request-Manager)**: Automatically creates a pull request with the repository's default branch as base
 	when a branch is created among other things.
-- Releaser WiP
-- Issue Manager WiP
+- **[Release Manager](Release-Manager)**: Automatically create releases using commands in commits message
+- **[Issue Manager](Issue-Manager)**: Manager the issues, automatically create issues from tasklist,
+	closes the issue if all issues in the tasklist are done, among other things
 
 With Bartholomew "The Butler" Smith, you can spend less time managing your repository and more time writing great code.
 It’s like having a butler for your GitHub repository! :tophat:
 
+By default, all managers are enabled, you can configure in the `.bartholomew.yaml` configuration file. 
+[Check here](Configuration-File) for mor information 
 
 ## Next features
-- [ ] Self-Approver
-- [ ] Auto Release
-- [ ] Issue Manager
-- [ ] Auto-fix linter
-- [ ] Check for TODOs in repository (create issues?)
-- [ ] Dont Merge Yet if WiP or has a not checked item in the checklist
-- [ ] PR checklist 
+- Self-Approver
+- Auto-fix linter
+- Check for TODOs in repository (create issues?)
+- Dont Merge Yet if WiP or has a not checked item in the checklist
+- PR checklist 
+- Read the config file from `.github` repository
