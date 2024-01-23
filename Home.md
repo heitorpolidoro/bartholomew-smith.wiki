@@ -17,10 +17,10 @@ It’s like having a butler for your GitHub repository! :tophat:
 
 
 ## Next features
-- [ ] Self-Approver heitorpolidoro/bartholomew-smith#4
-- [ ] Auto Release heitorpolidoro/bartholomew-smith#5
-- [ ] Issue Manager heitorpolidoro/bartholomew-smith#6
-- [ ] Auto-fix linter heitorpolidoro/bartholomew-smith#84
-- [ ] Check for TODOs in repository (create issues?) heitorpolidoro/bartholomew-smith#83
-- [ ] Dont Merge Yet if WiP or has a not checked item in the checklist heitorpolidoro/bartholomew-smith#86
-- [ ] PR checklist heitorpolidoro/bartholomew-smith#87
+- [ ] Self-Approver
+- [ ] Auto Release
+- [ ] Issue Manager
+- [ ] Auto-fix linter
+- [ ] Check for TODOs in repository (create issues?)
+- [ ] Dont Merge Yet if WiP or has a not checked item in the checklist
+- [ ] PR checklist 
