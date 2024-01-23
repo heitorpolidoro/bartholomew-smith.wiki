@@ -17,7 +17,7 @@ With Bartholomew "The Butler" Smith, you can spend less time managing your repos
 It’s like having a butler for your GitHub repository! :tophat:
 
 By default, all managers are enabled, you can configure in the `.bartholomew.yaml` configuration file. 
-[Check here](Configuration-File) for mor information 
+[Check here](Configuration-File) for more information 
 
 ## Next features
 - Self-Approver
