@@ -10,7 +10,8 @@ If the latest release are `1.2.3` will create the release `1.2.4`
 ## Configuration file
 In the `.bartholomew.yaml` configuration file you can disable the Release Manager
 ```yaml
-release_manager: false
+release_manager: 
+	enabled: false
 ```
 ## Next features
 - Autorelease

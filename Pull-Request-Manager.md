@@ -9,7 +9,8 @@ Also it can copy the title and the body of an issue to use to create the pull re
 ## Configuration file
 In the `.bartholomew.yaml` configuration file you can disable the Pull Request Manager
 ```yaml
-pull_request_manager: false
+pull_request_manager: 
+	enabled: false
 ```
 
 Other configurations
