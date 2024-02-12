@@ -23,7 +23,7 @@ The `repository_name` also can be `owner/repository_name`.
 In the `.bartholomew.yaml` configuration file you can disable the Issue Manager
 ```yaml
 issue_manager: 
-	enabled: false
+  enabled: false
 ```
 ## Next features
 - Automatically add issues to a project
