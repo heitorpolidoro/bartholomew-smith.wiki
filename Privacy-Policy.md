@@ -1,5 +1,3 @@
-Last updated: 2024-02-13
-
 Please read this Privacy Policy carefully before using the Bartholomew Smith GitHub App (the "Service") operated by 
 Your Name ("us", "we", or "our").
 
