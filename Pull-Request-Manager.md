@@ -57,7 +57,7 @@ pull_request_manager:
   auto_update: false 
 ```
 ---
-You can disable all the features of Pull Request Manager
+You can disable all the features of Pull Request Manager in `.bartholomew-smith.yml` file
 ```yaml
 pull_request_manager:
   enable: false 
@@ -82,6 +82,7 @@ pull_request_manager:
   link_issue: false
   auto_approve_logins: [ImgBotApp]
 ```
+---
 ## Next features
 
 - Able to link with issues in another repo?
