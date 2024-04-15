@@ -12,7 +12,7 @@ If the latest release are `1.2.3` will create the release `1.3.0`
 increasing the _bugfix_ or _path_ value. 
 If the latest release are `1.2.3` will create the release `1.2.4`
 
-NOTE: The last command will be used
+NOTE: The command of the latest commit will be used
 ![release](release.png)
 ---
 You can disable all the features of Release Manager in `.bartholomew-smith.yml` file
