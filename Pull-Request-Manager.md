@@ -103,7 +103,7 @@ pull_request_manager:
 | auto_update         | `true`(default), `false`              |
 ---
 ### Check Info
-![Check Info](pull_request_manager_check_info.png)
+![Check Info](pull-request-manager-check-info.png)
 
 ---
 
